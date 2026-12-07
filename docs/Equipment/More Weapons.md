@@ -46,6 +46,14 @@
 <td><p><span>1 GP</span></p></td>
 </tr>
 <tr>
+<td><p><span>Shovel</span></p></td>
+<td><p><span>1d6 Bludgeoning</span></p></td>
+<td><p><span>Versatile (1d8)</span></p></td>
+<td><p><span>Push</span></p></td>
+<td><p><span>5 lb.</span></p></td>
+<td><p><span>2 GP</span></p></td>
+</tr>
+<tr>
 <td colspan="6"><p><span>Simple Ranged Weapons</span></p></td>
 </tr>
 <tr>
