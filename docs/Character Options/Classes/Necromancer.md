@@ -995,19 +995,12 @@ Orthomancy Doctrine Spells
 | 7 | Staggering Smite, Stoneskin |
 | 9 | Wall of Stone, Animate Objects |
 
-Level 7: Drain Strike
-
-When you hit an attack using a Bone Weapon, you can expend one or more
-Necromantic Command, up to a maximum of your Intelligence modifier. When
-you do so, you deal an additional 1d6 Necrotic damage for each Command
-expended. You also regain a number of Hit Points equal to half of the
-Necrotic damage you deal with this feature.
-
 Level 7: Extra Attack
 
 You can attack twice instead of once whenever you take the Attack action
 on your turn. In addition, you can cast one of your cantrips that has a
-casting time of an action in place of one of those attacks.
+casting time of an action in place of one of those
+attacks.<sup><a href="#cmnt2" id="cmnt_ref2">[b]</a></sup>
 
 Level 14: Death Blade
 
@@ -1237,5 +1230,17 @@ by 5 feet.
 wounds, we should change this to any spell with a range of touch that
 deal damage. On the other hand, we could just switch it to spells that
 deal necrotic damage
+
+</div>
+
+<div>
+
+<a href="#cmnt_ref2" id="cmnt2">[b]</a>Level 7: Drain Strike
+
+When you hit an attack using a Bone Weapon, you can expend one or more
+Necromantic Command, up to a maximum of your Intelligence modifier. When
+you do so, you deal an additional 1d6 Necrotic damage for each Command
+expended. You also regain a number of Hit Points equal to half of the
+Necrotic damage you deal with this feature.
 
 </div>

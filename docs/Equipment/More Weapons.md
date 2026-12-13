@@ -92,6 +92,14 @@
 <td><p><span>225 GP</span></p></td>
 </tr>
 <tr>
+<td><p><span>Rope Dart</span></p></td>
+<td><p><span>1d4 Piercing</span></p></td>
+<td><p><span>Reach, Finesse</span></p></td>
+<td><p><span>Vex</span></p></td>
+<td><p><span>1 lb.</span></p></td>
+<td><p><span>5 GP</span></p></td>
+</tr>
+<tr>
 <td colspan="6"><p><span>Martial Ranged Weapons</span></p></td>
 </tr>
 <tr>
